@@ -1,5 +1,4 @@
-﻿"use client";
-
+"use client";
 import React, { useState } from "react";
 import Link from "next/link";
 
@@ -20,11 +19,9 @@ export default function Footer() {
             <span className="font-[family-name:var(--font-achiko)] text-3xl font-bold tracking-tight text-[#0B1B3A]">
               Onesimos
             </span>
-
             <p className="max-w-xs text-[15px] leading-relaxed text-[#0B1B3A]/70">
-              Personalized learning chapters and real-time speech evaluation for children ages 3 to 12.
+              Personalized learning chapters and real-time speech evaluation for children ages 3 to 9.
             </p>
-
             <form onSubmit={handleSubscribe} className="flex max-w-xs items-center overflow-hidden rounded-full border border-[#0B1B3A]/15 bg-white shadow-sm">
               <input
                 type="email"
@@ -44,14 +41,13 @@ export default function Footer() {
                 </svg>
               </button>
             </form>
-
             <div className="flex items-center gap-3 pt-2">
               <a
                 href="https://instagram.com/onesimosapp"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram"
-                className="flex items-center gap-2 text-[15px] font-medium text-[#0B1B3A]/70 transition-colors hover:text-[#E1306C]"
+                className="flex items-center gap-2 text-[15px] font-medium text-[#0B1B3A]/70 transition-colors hover:text-[#522DB8]"
               >
                 <div className="flex h-10 w-10 items-center justify-center rounded-full bg-gradient-to-tr from-[#FFDC80] via-[#F56040] to-[#833AB4] text-white">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -64,21 +60,19 @@ export default function Footer() {
               </a>
             </div>
           </div>
-
           {/* Links */}
           <div className="md:justify-self-center pt-2">
             <ul className="flex flex-col gap-4 text-base font-medium text-[#0B1B3A]">
-              <li><a href="#about" className="transition-colors hover:text-[#F97316]">About</a></li>
-              <li><a href="#features" className="transition-colors hover:text-[#F97316]">Features</a></li>
-              <li><a href="#curriculum" className="transition-colors hover:text-[#F97316]">Curriculum</a></li>
-              <li><a href="#pricing" className="transition-colors hover:text-[#F97316]">Pricing</a></li>
-              <li><Link href="/signup" className="transition-colors hover:text-[#F97316]">Start free</Link></li>
+              <li><a href="#about" className="transition-colors hover:text-[#522DB8]">About</a></li>
+              <li><a href="#features" className="transition-colors hover:text-[#522DB8]">Features</a></li>
+              <li><a href="#curriculum" className="transition-colors hover:text-[#522DB8]">Curriculum</a></li>
+              <li><a href="#pricing" className="transition-colors hover:text-[#522DB8]">Pricing</a></li>
+              <li><Link href="/signup" className="transition-colors hover:text-[#522DB8]">Start free</Link></li>
             </ul>
           </div>
-
           {/* Contact + stores */}
           <div className="flex flex-col gap-5 pt-2 md:items-end md:text-right">
-            <a href="mailto:crux@examplemirror.com" className="flex items-center gap-2 text-[15px] text-[#0B1B3A] md:flex-row-reverse hover:text-[#F97316] transition-colors">
+            <a href="mailto:crux@examplemirror.com" className="flex items-center gap-2 text-[15px] text-[#0B1B3A] md:flex-row-reverse hover:text-[#522DB8] transition-colors">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 opacity-70">
                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
                 <polyline points="22,6 12,13 2,6" />
@@ -91,7 +85,6 @@ export default function Footer() {
               </svg>
               +1 202 350 0607
             </a>
-
             <div className="mt-4 flex flex-col sm:flex-row items-center gap-3 md:justify-end w-full sm:w-auto">
               {/* Apple App Store */}
               <a
@@ -127,12 +120,11 @@ export default function Footer() {
             </div>
           </div>
         </div>
-
         <div className="mt-16 border-t border-[#0B1B3A]/10 pt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between text-sm text-[#0B1B3A]/60">
           <div className="flex flex-wrap items-center gap-2">
-            <Link href="/terms" className="hover:text-[#0B1B3A] transition-colors">Terms and Conditions</Link>
+            <Link href="/terms" className="hover:text-[#522DB8] transition-colors">Terms and Conditions</Link>
             <span className="px-1 text-[#0B1B3A]/20">|</span>
-            <Link href="/privacy" className="hover:text-[#0B1B3A] transition-colors">Privacy Policy</Link>
+            <Link href="/privacy" className="hover:text-[#522DB8] transition-colors">Privacy Policy</Link>
           </div>
           <p className="sm:text-right leading-relaxed">
             Copyright © 2026 Example Mirror Ltd | All Rights Reserved <br className="hidden sm:block" />
