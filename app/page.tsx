@@ -405,109 +405,98 @@ export default function LandingPage() {
 
       </div>
 
-                <section className="w-full bg-white pt-16 md:pt-24 pb-20 md:pb-28 px-6 md:px-12 text-[#0B1B3A] border-t border-gray-100/80 relative overflow-hidden" id="features">
+                        <section className="w-full bg-white pt-12 md:pt-20 pb-20 md:pb-28 px-6 md:px-12 text-[#0B1B3A] border-t border-gray-100" id="features">
           <div className="mx-auto max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
 
-              {/* Left column: Natural, unboxed mother and child picture */}
-              <div className="lg:col-span-5 flex items-center justify-center lg:justify-start order-2 lg:order-1">
+              {/* Left Column: Full-height / Expansive Mom & Child Image */}
+              <div className="lg:col-span-6 flex items-center justify-center">
                 <img
                   src="/images/mom-child-reading.png"
                   alt="Mother and child reading together on a tablet"
-                  className="w-full max-w-[480px] lg:max-w-full h-auto object-contain select-none"
+                  className="w-full max-w-[540px] lg:max-w-none h-auto object-contain select-none"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
 
-              {/* Right column: Headline and the three pillars */}
-              <div className="lg:col-span-7 order-1 lg:order-2">
-                <div className="max-w-xl mx-auto lg:mx-0 text-center lg:text-left mb-8 md:mb-10">
-                  <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#522DB8]/5 border border-[#522DB8]/10 text-[11px] font-extrabold tracking-widest text-[#522DB8] uppercase mb-4 shadow-2xs">
+              {/* Right Column: Title, Subtitle, and 3 Cards */}
+              <div className="lg:col-span-6 flex flex-col justify-center">
+                <div className="mb-8 text-left">
+                  <p className="text-xs font-black tracking-widest text-[#522DB8] uppercase mb-2">
                     Designed For Confidence
-                  </div>
-                  <h2 className="font-[family-name:var(--font-switzer)] text-3xl sm:text-5xl font-extrabold tracking-tight text-[#0B1B3A]">
+                  </p>
+                  <h2 className="font-[family-name:var(--font-switzer)] text-3xl sm:text-5xl font-extrabold tracking-tight text-[#0B1B3A] leading-[1.15]">
                     Built for Young Learners
                   </h2>
-                  <p className="mt-4 text-base sm:text-lg text-[#0B1B3A]/70 leading-relaxed font-normal">
+                  <p className="mt-3 text-base sm:text-lg text-[#0B1B3A]/70 leading-relaxed font-normal">
                     Three gentle pillars that guide children ages 3 to 9 to read with joy, independence, and pride.
                   </p>
                 </div>
 
-                <div className="flex flex-col gap-4 sm:gap-5">
+                {/* 3 Pillar Cards (NO pill badges, clean typography) */}
+                <div className="flex flex-col gap-4">
 
                   {/* Pillar: Speech Evaluation */}
-                  <div className="group relative p-5 sm:p-6 rounded-[24px] bg-gradient-to-b from-white to-[#FAFBFD] border border-black/[0.06] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(11,27,58,0.07)] hover:-translate-y-0.5 transition-all duration-300 flex items-start gap-4 sm:gap-5">
+                  <div className="p-5 sm:p-6 rounded-[24px] bg-gradient-to-b from-white to-[#FAFBFD] border border-black/[0.06] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(11,27,58,0.07)] transition-all duration-300 flex items-center gap-5">
                     <div className="w-16 h-16 sm:w-20 sm:h-20 flex-shrink-0 flex items-center justify-center">
                       <img
                         src="/images/icons/microphone-3d.png"
                         alt=""
-                        className="w-14 h-14 sm:w-16 sm:h-16 object-contain group-hover:scale-110 transition-transform duration-300"
+                        className="w-14 h-14 sm:w-16 sm:h-16 object-contain"
                         loading="lazy"
                         decoding="async"
                       />
                     </div>
-                    <div className="flex-1 min-w-0 pt-1">
-                      <h3 className="font-[family-name:var(--font-switzer)] text-lg sm:text-xl font-bold text-[#0B1B3A] tracking-tight group-hover:text-[#522DB8] transition-colors">
+                    <div className="flex-1 min-w-0">
+                      <h3 className="font-[family-name:var(--font-switzer)] text-lg sm:text-xl font-bold text-[#0B1B3A] tracking-tight">
                         Speech Evaluation
                       </h3>
-                      <p className="mt-1.5 text-sm sm:text-[15px] leading-relaxed text-[#0B1B3A]/70 font-normal">
+                      <p className="mt-1 text-sm sm:text-[15px] leading-relaxed text-[#0B1B3A]/70 font-normal">
                         Real time voice recognition that listens as your child reads aloud and provides encouraging, gentle feedback.
                       </p>
-                      <div className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-[#522DB8]/10 px-2.5 py-1 text-[11px] font-extrabold tracking-wide uppercase text-[#522DB8]">
-                        <span className="h-1.5 w-1.5 rounded-full bg-[#522DB8]" />
-                        Listens without interrupting
-                      </div>
                     </div>
                   </div>
 
                   {/* Pillar: Adaptive Chapters */}
-                  <div className="group relative p-5 sm:p-6 rounded-[24px] bg-gradient-to-b from-white to-[#FAFBFD] border border-black/[0.06] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(11,27,58,0.07)] hover:-translate-y-0.5 transition-all duration-300 flex items-start gap-4 sm:gap-5">
+                  <div className="p-5 sm:p-6 rounded-[24px] bg-gradient-to-b from-white to-[#FAFBFD] border border-black/[0.06] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(11,27,58,0.07)] transition-all duration-300 flex items-center gap-5">
                     <div className="w-16 h-16 sm:w-20 sm:h-20 flex-shrink-0 flex items-center justify-center">
                       <img
                         src="/images/icons/storybook-3d.png"
                         alt=""
-                        className="w-14 h-14 sm:w-16 sm:h-16 object-contain group-hover:scale-110 transition-transform duration-300"
+                        className="w-14 h-14 sm:w-16 sm:h-16 object-contain"
                         loading="lazy"
                         decoding="async"
                       />
                     </div>
-                    <div className="flex-1 min-w-0 pt-1">
-                      <h3 className="font-[family-name:var(--font-switzer)] text-lg sm:text-xl font-bold text-[#0B1B3A] tracking-tight group-hover:text-[#D97706] transition-colors">
+                    <div className="flex-1 min-w-0">
+                      <h3 className="font-[family-name:var(--font-switzer)] text-lg sm:text-xl font-bold text-[#0B1B3A] tracking-tight">
                         Adaptive Chapters
                       </h3>
-                      <p className="mt-1.5 text-sm sm:text-[15px] leading-relaxed text-[#0B1B3A]/70 font-normal">
+                      <p className="mt-1 text-sm sm:text-[15px] leading-relaxed text-[#0B1B3A]/70 font-normal">
                         Personalized story chapters that dynamically adapt to your childs reading pace, interests, and growing vocabulary.
                       </p>
-                      <div className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-[#D97706]/10 px-2.5 py-1 text-[11px] font-extrabold tracking-wide uppercase text-[#D97706]">
-                        <span className="h-1.5 w-1.5 rounded-full bg-[#D97706]" />
-                        Grows with every chapter
-                      </div>
                     </div>
                   </div>
 
                   {/* Pillar: Parent Protection */}
-                  <div className="group relative p-5 sm:p-6 rounded-[24px] bg-gradient-to-b from-white to-[#FAFBFD] border border-black/[0.06] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(11,27,58,0.07)] hover:-translate-y-0.5 transition-all duration-300 flex items-start gap-4 sm:gap-5">
+                  <div className="p-5 sm:p-6 rounded-[24px] bg-gradient-to-b from-white to-[#FAFBFD] border border-black/[0.06] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(11,27,58,0.07)] transition-all duration-300 flex items-center gap-5">
                     <div className="w-16 h-16 sm:w-20 sm:h-20 flex-shrink-0 flex items-center justify-center">
                       <img
                         src="/images/icons/shield-3d.png"
                         alt=""
-                        className="w-14 h-14 sm:w-16 sm:h-16 object-contain group-hover:scale-110 transition-transform duration-300"
+                        className="w-14 h-14 sm:w-16 sm:h-16 object-contain"
                         loading="lazy"
                         decoding="async"
                       />
                     </div>
-                    <div className="flex-1 min-w-0 pt-1">
-                      <h3 className="font-[family-name:var(--font-switzer)] text-lg sm:text-xl font-bold text-[#0B1B3A] tracking-tight group-hover:text-[#059669] transition-colors">
+                    <div className="flex-1 min-w-0">
+                      <h3 className="font-[family-name:var(--font-switzer)] text-lg sm:text-xl font-bold text-[#0B1B3A] tracking-tight">
                         Parent Protection
                       </h3>
-                      <p className="mt-1.5 text-sm sm:text-[15px] leading-relaxed text-[#0B1B3A]/70 font-normal">
+                      <p className="mt-1 text-sm sm:text-[15px] leading-relaxed text-[#0B1B3A]/70 font-normal">
                         100% Parent PIN protection ensures a safe, COPPA compliant, ad free environment for every reading session.
                       </p>
-                      <div className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-[#059669]/10 px-2.5 py-1 text-[11px] font-extrabold tracking-wide uppercase text-[#059669]">
-                        <span className="h-1.5 w-1.5 rounded-full bg-[#059669]" />
-                        COPPA compliant and ad free
-                      </div>
                     </div>
                   </div>
 
