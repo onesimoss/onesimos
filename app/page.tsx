@@ -1,9 +1,9 @@
-// Build Trigger: 2026-11-17T15:29:52.755Z
 "use client";
 
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Footer from "@/components/Footer";
+import FeaturesSection from "@/components/landing/FeaturesSection";
 import CurriculumSection from "@/components/landing/CurriculumSection";
 import PricingSection from "@/components/landing/PricingSection";
 
@@ -173,6 +173,7 @@ export default function LandingPage() {
                 className="absolute inset-0 bg-[#0B1B3A]/25 backdrop-blur-2xl transition-opacity"
                 onClick={() => { setMenuOpen(false); setNavExpanded(false); }}
               />
+
               <div className="relative z-20 w-full max-w-[340px] flex justify-end mb-2">
                 <button
                   type="button"
@@ -185,6 +186,7 @@ export default function LandingPage() {
                   </svg>
                 </button>
               </div>
+
               <div className="relative z-10 flex flex-col items-center gap-3.5 w-full max-w-[340px]">
                 <div
                   onClick={(e) => {
@@ -215,6 +217,7 @@ export default function LandingPage() {
                     </div>
                   )}
                 </div>
+
                 <div className="w-full bg-white/95 backdrop-blur-2xl rounded-[28px] shadow-[0_20px_40px_rgba(0,0,0,0.3)] border border-white/80 overflow-hidden transition-all duration-300">
                   <button
                     type="button"
@@ -238,6 +241,7 @@ export default function LandingPage() {
                       </svg>
                     </div>
                   </button>
+
                   {navExpanded && (
                     <nav className="flex flex-col px-3 pb-3 border-t border-black/5 pt-2">
                       <a
@@ -271,6 +275,7 @@ export default function LandingPage() {
                     </nav>
                   )}
                 </div>
+
                 <div className="flex items-center gap-3 w-full">
                   <Link
                     href="/login"
@@ -303,9 +308,11 @@ export default function LandingPage() {
                   {phrases[phraseIndex]}
                 </h1>
               </div>
+
               <p className="mt-4 text-base sm:text-lg text-white/90 leading-relaxed max-w-[340px] font-normal drop-shadow-sm">
                 Personalized learning chapters and real-time speech evaluation designed to build independent confidence in young readers.
               </p>
+
               <div className="mt-16 md:mt-8 flex w-full md:w-auto flex-nowrap items-center justify-center md:justify-start gap-3 md:gap-4">
                 <Link
                   href="/signup"
@@ -352,6 +359,7 @@ export default function LandingPage() {
                   </div>
                 </div>
               </button>
+
               <img
                 src="/hero-characters.png"
                 alt="Family Reading On Sofa"
@@ -375,6 +383,7 @@ export default function LandingPage() {
               </div>
             </div>
           </button>
+
           <div className="block md:hidden relative z-20 w-full flex justify-center pointer-events-none mt-2">
             <img
               src="/hero-characters.png"
@@ -384,100 +393,8 @@ export default function LandingPage() {
           </div>
         </div>
 
-        {/* FEATURES SECTION (Pure White Canvas, Natural Unboxed Image) */}
-        <section className="w-full bg-white pt-12 md:pt-20 pb-20 md:pb-28 px-6 md:px-12 text-[#0B1B3A] border-t border-gray-100" id="features">
-          <div className="mx-auto max-w-7xl">
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-              <div className="lg:col-span-6 flex items-center justify-center">
-                <img
-                  src="/images/mom-child-reading.png"
-                  alt="Mother and child reading together on a tablet"
-                  className="w-full max-w-[540px] lg:max-w-none h-auto object-contain select-none"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div className="lg:col-span-6 flex flex-col justify-center">
-                <div className="mb-8 text-left">
-                  <p className="text-xs font-black tracking-widest text-[#522DB8] uppercase mb-2">
-                    Designed For Confidence
-                  </p>
-                  <h2 className="font-[family-name:var(--font-switzer)] text-3xl sm:text-5xl font-extrabold tracking-tight text-[#0B1B3A] leading-[1.15]">
-                    Built for Young Learners
-                  </h2>
-                  <p className="mt-3 text-base sm:text-lg text-[#0B1B3A]/70 leading-relaxed font-normal">
-                    Three gentle pillars that guide children ages 3 to 9 to read with joy, independence, and pride.
-                  </p>
-                </div>
-                
-                <div className="flex flex-col gap-4">
-                  {/* Pillar: Speech Evaluation */}
-                  <div className="p-5 sm:p-6 rounded-[24px] bg-gradient-to-b from-white to-[#FAFBFD] border border-black/[0.06] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(11,27,58,0.07)] transition-all duration-300 flex items-center gap-5">
-                    <div className="w-16 h-16 sm:w-20 sm:h-20 flex-shrink-0 flex items-center justify-center">
-                      <img
-                        src="/images/icons/microphone-3d.png"
-                        alt=""
-                        className="w-14 h-14 sm:w-16 sm:h-16 object-contain"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </div>
-                    <div className="flex-1 min-w-0">
-                      <h3 className="font-[family-name:var(--font-switzer)] text-lg sm:text-xl font-bold text-[#0B1B3A] tracking-tight">
-                        Speech Evaluation
-                      </h3>
-                      <p className="mt-1 text-sm sm:text-[15px] leading-relaxed text-[#0B1B3A]/70 font-normal">
-                        Real time voice recognition that listens as your child reads aloud and provides encouraging, gentle feedback.
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Pillar: Adaptive Chapters */}
-                  <div className="p-5 sm:p-6 rounded-[24px] bg-gradient-to-b from-white to-[#FAFBFD] border border-black/[0.06] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(11,27,58,0.07)] transition-all duration-300 flex items-center gap-5">
-                    <div className="w-16 h-16 sm:w-20 sm:h-20 flex-shrink-0 flex items-center justify-center">
-                      <img
-                        src="/images/icons/storybook-3d.png"
-                        alt=""
-                        className="w-14 h-14 sm:w-16 sm:h-16 object-contain"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </div>
-                    <div className="flex-1 min-w-0">
-                      <h3 className="font-[family-name:var(--font-switzer)] text-lg sm:text-xl font-bold text-[#0B1B3A] tracking-tight">
-                        Adaptive Chapters
-                      </h3>
-                      <p className="mt-1 text-sm sm:text-[15px] leading-relaxed text-[#0B1B3A]/70 font-normal">
-                        Personalized story chapters that dynamically adapt to your childs reading pace, interests, and growing vocabulary.
-                      </p>
-                    </div>
-                  </div>
-
-                  {/* Pillar: Parent Protection */}
-                  <div className="p-5 sm:p-6 rounded-[24px] bg-gradient-to-b from-white to-[#FAFBFD] border border-black/[0.06] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_15px_35px_rgba(11,27,58,0.07)] transition-all duration-300 flex items-center gap-5">
-                    <div className="w-16 h-16 sm:w-20 sm:h-20 flex-shrink-0 flex items-center justify-center">
-                      <img
-                        src="/images/icons/shield-3d.png"
-                        alt=""
-                        className="w-14 h-14 sm:w-16 sm:h-16 object-contain"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </div>
-                    <div className="flex-1 min-w-0">
-                      <h3 className="font-[family-name:var(--font-switzer)] text-lg sm:text-xl font-bold text-[#0B1B3A] tracking-tight">
-                        Parent Protection
-                      </h3>
-                      <p className="mt-1 text-sm sm:text-[15px] leading-relaxed text-[#0B1B3A]/70 font-normal">
-                        100% Parent PIN protection ensures a safe, COPPA compliant, ad free environment for every reading session.
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
+        {/* FEATURES SECTION (Pure White Canvas, Grand 3D Mother & Child, Elevated Pillar Cards) */}
+        <FeaturesSection />
 
         {/* CURRICULUM BENTO SECTION */}
         <CurriculumSection />
@@ -527,6 +444,7 @@ export default function LandingPage() {
                   <path d="M18 6L6 18M6 6l12 12" />
                 </svg>
               </button>
+
               <div className="flex items-center gap-3 mb-6">
                 <div className="w-12 h-12 rounded-full bg-emerald-100 flex items-center justify-center">
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#059669" strokeWidth="2">
@@ -538,6 +456,7 @@ export default function LandingPage() {
                   <p className="text-sm text-gray-500 font-medium">COPPA Compliant Platform</p>
                 </div>
               </div>
+
               <div className="space-y-4 text-sm leading-relaxed text-gray-700">
                 <p className="font-semibold text-[#0B1B3A]">
                   Onesimos is designed for children ages 3 to 9 and fully complies with COPPA regulations.
@@ -561,6 +480,7 @@ export default function LandingPage() {
                   </li>
                 </ul>
               </div>
+
               <div className="mt-8 flex gap-3">
                 <button
                   onClick={() => setCoppaOpen(false)}
