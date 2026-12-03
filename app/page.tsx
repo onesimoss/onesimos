@@ -114,9 +114,19 @@ export default function LandingPage() {
           </div>
 
           {/* Hero Background Photos */}
-          <div className="absolute inset-0 w-full h-full z-0 overflow-hidden">
-            <img src="/hero-bg-desktop.jpg" alt="Onesimos Desktop Hero" className="hidden md:block w-full h-full object-cover object-center" />
-            <img src="/hero-bg-mobile.jpg" alt="Onesimos Mobile Hero" className="block md:hidden w-full h-full object-cover object-center" />
+          <div className="absolute inset-0 w-full h-full z-0 overflow-hidden pointer-events-none">
+            <img
+              src="/hero-bg-desktop.jpg"
+              alt="Onesimos Desktop Hero Background"
+              className="hidden md:block w-full h-full object-cover object-center"
+              loading="eager"
+            />
+            <img
+              src="/hero-bg-mobile.jpg"
+              alt="Onesimos Mobile Hero Background"
+              className="block md:hidden w-full h-full object-cover object-center"
+              loading="eager"
+            />
           </div>
 
           {/* Fixed Header */}
@@ -297,9 +307,9 @@ export default function LandingPage() {
           )}
 
           {/* Hero Main Content */}
-          <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 pt-28 md:pt-32 pb-6 md:pb-12 flex-grow grid grid-cols-1 md:grid-cols-12 items-center gap-8">
+          <div className="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 pt-28 md:pt-32 pb-4 md:pb-12 flex-grow grid grid-cols-1 md:grid-cols-12 items-center gap-6 md:gap-8">
             <div className="md:col-span-6 lg:col-span-6 flex flex-col justify-center items-start text-white max-w-full md:max-w-none">
-              <div className="h-[200px] sm:h-[220px] lg:h-[260px] flex items-end sm:items-center pb-2 sm:pb-0 mt-2">
+              <div className="h-[180px] sm:h-[220px] lg:h-[260px] flex items-end sm:items-center pb-2 sm:pb-0 mt-2">
                 <h1
                   className={`font-[family-name:var(--font-switzer)] text-[2.7rem] sm:text-6xl lg:text-7xl font-extrabold leading-[1.05] tracking-tight whitespace-pre-line transition-opacity duration-300 ${
                     fade ? "opacity-100" : "opacity-0"
@@ -313,7 +323,7 @@ export default function LandingPage() {
                 Personalized learning chapters and real-time speech evaluation designed to build independent confidence in young readers.
               </p>
 
-              <div className="mt-16 md:mt-8 flex w-full md:w-auto flex-nowrap items-center justify-center md:justify-start gap-3 md:gap-4">
+              <div className="mt-8 sm:mt-12 md:mt-8 flex w-full md:w-auto flex-nowrap items-center justify-center md:justify-start gap-3 md:gap-4">
                 <Link
                   href="/signup"
                   className="inline-flex items-center justify-center rounded-full bg-[#FACC15] px-5 py-3 text-[13px] md:px-7 md:py-3.5 md:text-sm font-bold text-[#0B1B3A] transition-all hover:bg-white hover:scale-105 active:scale-95 shadow-xl"
@@ -364,6 +374,7 @@ export default function LandingPage() {
                 src="/hero-characters.png"
                 alt="Family Reading On Sofa"
                 className="absolute bottom-0 right-6 lg:right-16 w-[560px] lg:w-[720px] xl:w-[800px] max-w-none object-contain pointer-events-none drop-shadow-2xl translate-y-[18%]"
+                loading="eager"
               />
             </div>
           </div>
@@ -384,11 +395,12 @@ export default function LandingPage() {
             </div>
           </button>
 
-          <div className="block md:hidden relative z-20 w-full flex justify-center pointer-events-none mt-2">
+          <div className="block md:hidden relative z-20 w-full flex justify-center pointer-events-none pb-2">
             <img
               src="/hero-characters.png"
               alt="Onesimos Family Learning"
-              className="w-[90%] max-w-[400px] h-auto object-contain drop-shadow-2xl -translate-x-3 translate-y-[14%]"
+              className="w-[92%] max-w-[380px] h-auto object-contain drop-shadow-2xl"
+              loading="eager"
             />
           </div>
         </div>
