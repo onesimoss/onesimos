@@ -127,7 +127,7 @@ export default function Footer() {
             <Link href="/privacy" className="hover:text-[#522DB8] transition-colors">Privacy Policy</Link>
           </div>
           <p className="sm:text-right leading-relaxed">
-            Copyright © 2026 Example Mirror Ltd | All Rights Reserved <br className="hidden sm:block" />
+            Copyright &copy; 2026 Example Mirror Ltd | All Rights Reserved <br className="hidden sm:block" />
             <span className="text-xs opacity-75">(Onesimos is a product of Example Mirror Ltd)</span>
           </p>
         </div>
